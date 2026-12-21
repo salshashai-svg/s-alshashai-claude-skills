@@ -5,9 +5,9 @@ Two free Claude skills for building projects without losing context or quality:
 1. **Project Continuity** — never lose your stopping point, approved decisions, or next step when a conversation grows long or a new session starts.
 2. **Constructive Critic (النقد البنّاء)** — Claude debates itself (advocate / critic / judge) before every meaningful step, so weak ideas and hidden risks are caught before they become expensive.
 
-**[⬇ Download Project Continuity](https://github.com/salshashai-svg/claude-project-continuity/releases/download/v1.0.0/project-continuity.zip)** · **[⬇ Download Constructive Critic](https://github.com/salshashai-svg/claude-project-continuity/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)**
+**[⬇ Download Project Continuity](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)** · **[⬇ Download Constructive Critic](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)**
 
-**[⬇ حمّل مهارة استمرارية المشروع](https://github.com/salshashai-svg/claude-project-continuity/releases/download/v1.0.0/project-continuity.zip)** · **[⬇ حمّل مهارة النقد البنّاء](https://github.com/salshashai-svg/claude-project-continuity/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)**
+**[⬇ حمّل مهارة استمرارية المشروع](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)** · **[⬇ حمّل مهارة النقد البنّاء](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)**
 
 ---
 
@@ -74,7 +74,7 @@ Never store passwords, API keys, or tokens in the state files.
 
 # Constructive Critic — النقد البنّاء
 
-**[⬇ Download Constructive Critic](https://github.com/salshashai-svg/claude-project-continuity/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)**
+**[⬇ Download Constructive Critic](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)**
 
 A Claude skill that makes Claude debate itself before building: an **advocate** argues the strongest case for the step, a **critic** attacks it constructively (wrong problem, simpler path, UX confusion, edge cases, security, cost, maintenance, reversibility), and a **judge** delivers a verdict — proceed, proceed with changes, pause and ask, or do not proceed — before anything is executed. The debate scales to the stakes, so small steps stay fast and important decisions get challenged properly. It works for any project, and pairs with Project Continuity: critique the step, then record the decision so it is never re-debated or forgotten.
 
