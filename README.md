@@ -1,14 +1,27 @@
 # Claude Skills by Saeed — مهارات Claude
 
-Three free Claude skills that work as one system for building projects: **plan it, critique each step, and never lose your place.**
+Four free Claude skills that work as one system for building projects: **plan it, design it like a professional, critique each step, and never lose your place.**
 
 1. **App Blueprint (مخطط التطبيق)** — turn a rough idea into a clear building plan: at most five easy questions in plain language, then the screens, the data, the simplest suitable technology, a small first version, and copy-paste build prompts for Claude Code.
-2. **Constructive Critic (النقد البنّاء)** — Claude debates itself (advocate / critic / judge) before every meaningful step, so weak ideas and hidden risks are caught before they become expensive.
-3. **Project Continuity** — never lose your stopping point, approved decisions, or next step when a conversation grows long or a new session starts.
+2. **Pro App Design (مهندس تصميم التطبيقات)** — design engineering with motion: a real design system first, a ban on the visual clichés that scream "AI made this", and purposeful motion graphics with exact timing, so the app looks like an experienced designer's work. Strong Arabic/RTL support.
+3. **Constructive Critic (النقد البنّاء)** — Claude debates itself (advocate / critic / judge) before every meaningful step, so weak ideas and hidden risks are caught before they become expensive.
+4. **Project Continuity** — never lose your stopping point, approved decisions, or next step when a conversation grows long or a new session starts.
 
-**[⬇ Download App Blueprint](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/app-blueprint-v1.0.0/app-blueprint.zip)** · **[⬇ Download Constructive Critic](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)** · **[⬇ Download Project Continuity](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)**
+**[⬇ App Blueprint](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/app-blueprint-v1.0.0/app-blueprint.zip)** · **[⬇ Pro App Design](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/pro-app-design-v1.0.0/pro-app-design.zip)** · **[⬇ Constructive Critic](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)** · **[⬇ Project Continuity](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)**
 
-**[⬇ حمّل مخطط التطبيق](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/app-blueprint-v1.0.0/app-blueprint.zip)** · **[⬇ حمّل النقد البنّاء](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)** · **[⬇ حمّل استمرارية المشروع](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)**
+**[⬇ مخطط التطبيق](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/app-blueprint-v1.0.0/app-blueprint.zip)** · **[⬇ مهندس تصميم التطبيقات](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/pro-app-design-v1.0.0/pro-app-design.zip)** · **[⬇ النقد البنّاء](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)** · **[⬇ استمرارية المشروع](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)**
+
+---
+
+# Pro App Design — مهندس تصميم التطبيقات
+
+**[⬇ Download Pro App Design](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/pro-app-design-v1.0.0/pro-app-design.zip)**
+
+Makes Claude work as a senior design engineer: it builds a real design system first (typography, color, spacing, components, and every state including empty/loading/error), bans the clichés that make apps look AI-made (purple gradients everywhere, identical cards, emoji icons, fake content), and adds purposeful motion — micro-interactions, directional transitions, choreographed entrances — with exact durations and easing. Then it screenshots its own work, critiques it, and fixes the weakest part before calling it done. Modes: design a new app, redesign a weak-looking one, or a motion-only pass. Arabic/RTL is treated as a first-class citizen, not an afterthought.
+
+Install: upload `pro-app-design.zip` in Claude via **Customize > Skills > + > Create skill > Upload a skill**, or copy the `pro-app-design` folder into `.claude/skills/` for Claude Code.
+
+مهارة تجعل Claude يعمل كمهندس تصميم تطبيقات ذي خبرة: يبني نظام تصميم حقيقي أولًا، ويمنع الكليشيهات التي تفضح شغل الذكاء الاصطناعي، ويضيف حركة مدروسة بتوقيت دقيق، ثم يراجع عمله بنفسه ويصلح أضعف نقطة قبل التسليم.
 
 ---
 
