@@ -1,5 +1,9 @@
 # Project Continuity — Claude Skill
 
+**[⬇ Download the skill (project-continuity.zip)](https://github.com/salshashai-svg/claude-project-continuity/releases/download/v1.0.0/project-continuity.zip)**
+
+**[⬇ حمّل المهارة مباشرة](https://github.com/salshashai-svg/claude-project-continuity/releases/download/v1.0.0/project-continuity.zip)**
+
 A Claude skill that protects large projects from context loss. When a conversation grows long, gets compacted, or you start a new session, Claude often forgets earlier instructions and approved decisions. This skill moves the source of truth out of the conversation and into your project:
 
 - `.claude/project-state/STATE.md` — exact stopping point, completed and verified work, next steps
