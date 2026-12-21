@@ -1,10 +1,10 @@
 # Claude Skills by Saeed — مهارات Claude
 
-Five free Claude skills that work as one system: **plan it, design the app like a professional, design the video like a motion expert, critique each step, and never lose your place.**
+Five free Claude skills that work as one system: **plan it, design the app like a professional, produce the video like a full studio, critique each step, and never lose your place.**
 
 1. **App Blueprint (مخطط التطبيق)** — turn a rough idea into a clear building plan: at most five easy questions in plain language, then the screens, the data, the simplest suitable technology, a small first version, and copy-paste build prompts for Claude Code.
 2. **Pro App Design (مهندس تصميم التطبيقات)** — design engineering with motion: a real design system first, a ban on the visual clichés that scream "AI made this", and purposeful motion graphics with exact timing, so the app looks like an experienced designer's work. Strong Arabic/RTL support.
-3. **Pro Video Design (مصمم الفيديوهات والموشن جرافيك)** — professional video and motion-graphics design: a scroll-stopping hook, storyboard, visual system, Arabic typography and word-by-word captions, choreographed motion synced to the audio beat, sound design, platform safe zones, and a frame-by-frame self-critique before delivery.
+3. **Pro Video Design (استوديو الفيديو والموشن جرافيك)** — a complete video studio in one skill, like a polished editing app: direction, script, voice, music and sound effects, editing, motion graphics, color grading, captions, and quality control: a scroll-stopping hook, storyboard, visual system, Arabic typography and word-by-word captions, choreographed motion synced to the audio beat, sound design, platform safe zones, and a frame-by-frame self-critique before delivery.
 4. **Constructive Critic (النقد البنّاء)** — Claude debates itself (advocate / critic / judge) before every meaningful step, so weak ideas and hidden risks are caught before they become expensive.
 5. **Project Continuity** — never lose your stopping point, approved decisions, or next step when a conversation grows long or a new session starts.
 
@@ -14,15 +14,15 @@ Five free Claude skills that work as one system: **plan it, design the app like 
 
 ---
 
-# Pro Video Design — مصمم الفيديوهات والموشن جرافيك
+# Pro Video Design — استوديو الفيديو والموشن جرافيك
 
 **[⬇ Download Pro Video Design](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/pro-video-design-v1.0.0/pro-video-design.zip)**
 
-Makes Claude work as a senior motion designer: a hook that stops the scroll in the first two seconds, a storyboard with a new visual beat every 2–4 seconds, a restrained visual system with strong Arabic typography and word-by-word highlighted captions, choreographed motion that lands on the audio beat, clean sound design, platform safe zones, and a frame-by-frame self-critique (watch muted, listen blind) before delivery. Modes: design a new video, redesign a weak one, a motion-only pass, or a series template. For app interfaces, use its sibling skill Pro App Design.
+Makes Claude work as a complete video studio — director, scriptwriter, voice director, sound designer, motion designer, colorist, and quality controller, like a polished editing app such as CapCut: a hook that stops the scroll in the first two seconds, a storyboard with a new visual beat every 2–4 seconds, a restrained visual system with strong Arabic typography and word-by-word highlighted captions, choreographed motion that lands on the audio beat, clean sound design, platform safe zones, and a frame-by-frame self-critique (watch muted, listen blind) before delivery. Modes: design a new video, redesign a weak one, a motion-only pass, or a series template. For app interfaces, use its sibling skill Pro App Design.
 
 Install: upload `pro-video-design.zip` in Claude via **Customize > Skills > + > Create skill > Upload a skill**, or copy the `pro-video-design` folder into `.claude/skills/` for Claude Code.
 
-مهارة تجعل Claude يعمل كمصمم فيديوهات وموشن جرافيك ذي خبرة: هوك يوقف التمرير في أول ثانيتين، ستوري بورد بإيقاع مدروس، نظام بصري راقٍ بترجمة عربية كلمة بكلمة، حركة مصممة على نبضة الصوت، ومراجعة إطار بإطار قبل التسليم.
+مهارة تجعل Claude يعمل كاستوديو فيديو كامل: إخراج وسيناريو وصوت وموسيقى ومؤثرات ومونتاج وموشن جرافيك وتلوين وترجمة ومراجعة جودة، فيخرج الفيديو كأنه من استوديو محترف: هوك يوقف التمرير في أول ثانيتين، ستوري بورد بإيقاع مدروس، نظام بصري راقٍ بترجمة عربية كلمة بكلمة، حركة مصممة على نبضة الصوت، ومراجعة إطار بإطار قبل التسليم.
 
 ---
 
