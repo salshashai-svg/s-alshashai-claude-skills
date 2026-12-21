@@ -1,13 +1,26 @@
 # Claude Skills by Saeed — مهارات Claude
 
-Two free Claude skills for building projects without losing context or quality:
+Three free Claude skills that work as one system for building projects: **plan it, critique each step, and never lose your place.**
 
-1. **Project Continuity** — never lose your stopping point, approved decisions, or next step when a conversation grows long or a new session starts.
+1. **App Blueprint (مخطط التطبيق)** — turn a rough idea into a clear building plan: at most five easy questions in plain language, then the screens, the data, the simplest suitable technology, a small first version, and copy-paste build prompts for Claude Code.
 2. **Constructive Critic (النقد البنّاء)** — Claude debates itself (advocate / critic / judge) before every meaningful step, so weak ideas and hidden risks are caught before they become expensive.
+3. **Project Continuity** — never lose your stopping point, approved decisions, or next step when a conversation grows long or a new session starts.
 
-**[⬇ Download Project Continuity](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)** · **[⬇ Download Constructive Critic](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)**
+**[⬇ Download App Blueprint](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/app-blueprint-v1.0.0/app-blueprint.zip)** · **[⬇ Download Constructive Critic](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)** · **[⬇ Download Project Continuity](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)**
 
-**[⬇ حمّل مهارة استمرارية المشروع](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)** · **[⬇ حمّل مهارة النقد البنّاء](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)**
+**[⬇ حمّل مخطط التطبيق](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/app-blueprint-v1.0.0/app-blueprint.zip)** · **[⬇ حمّل النقد البنّاء](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/constructive-critic-v1.0.0/constructive-critic.zip)** · **[⬇ حمّل استمرارية المشروع](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/v1.0.0/project-continuity.zip)**
+
+---
+
+# App Blueprint — مخطط التطبيق
+
+**[⬇ Download App Blueprint](https://github.com/salshashai-svg/s-alshashai-claude-skills/releases/download/app-blueprint-v1.0.0/app-blueprint.zip)**
+
+Have an app idea but do not know where to start? This skill asks at most five easy questions in plain everyday language, with ready-made choices — and "I don't know, choose for me" is always an acceptable answer. Then it delivers: your app in one sentence, the screens, the information it keeps, the simplest suitable technology explained simply with its expected cost, a small first version to build first, numbered copy-paste prompts for Claude Code in the right order, and honest warnings. Made for non-technical users: it never asks about frameworks or databases by name.
+
+Install: upload `app-blueprint.zip` in Claude via **Customize > Skills > + > Create skill > Upload a skill**, or copy the `app-blueprint` folder into `.claude/skills/` for Claude Code. Then just say: «عندي فكرة تطبيق… خطط لي المشروع».
+
+مهارة تحوّل فكرة التطبيق في رأسك إلى خطة بناء واضحة: خمسة أسئلة سهلة كحد أقصى بلغة بسيطة واختيارات جاهزة، ثم الشاشات والبيانات وأبسط تقنية مناسبة ونسخة أولى صغيرة وأوامر بناء جاهزة للنسخ في Claude Code بالترتيب الصحيح.
 
 ---
 
